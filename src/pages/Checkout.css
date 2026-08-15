@@ -1,0 +1,79 @@
+.checkout-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: #f5f7fb;
+  font-family: Arial, sans-serif;
+}
+
+.checkout-page h1 {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.booking-summary,
+.customer-details {
+  max-width: 700px;
+  margin: 0 auto 25px;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.booking-summary h2,
+.customer-details h2 {
+  margin-top: 0;
+}
+
+.booking-summary p {
+  margin: 12px 0;
+  color: #444;
+}
+
+.customer-details form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.customer-details label {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.customer-details input[type="text"],
+.customer-details input[type="tel"],
+.customer-details input[type="email"] {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.customer-details input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.customer-details label:has(input[type="radio"]) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: normal;
+}
+
+.customer-details button {
+  margin-top: 20px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.customer-details button:hover {
+  background: #1d4ed8;
+}
