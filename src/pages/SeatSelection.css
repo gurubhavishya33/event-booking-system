@@ -1,0 +1,244 @@
+.seat-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(
+    135deg,
+    #101b45,
+    #182b68,
+    #303d91,
+    #4b2c91
+  );
+
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+.seat-card {
+  width: 900px;
+  max-width: 100%;
+  padding: 45px 50px;
+
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  border-radius: 22px;
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.3),
+    inset 0 1px 1px rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(15px);
+
+  color: white;
+  text-align: center;
+}
+
+.seat-card h1 {
+  margin: 0;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.seat-subtitle {
+  margin-top: 10px;
+  margin-bottom: 25px;
+  color: #d9def5;
+  font-size: 16px;
+}
+
+.seat-event-name {
+  margin: 0 auto 25px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.stage {
+  width: 85%;
+  margin: 0 auto 32px;
+  padding: 12px;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    90deg,
+    #00c6ff,
+    #348de5
+  );
+
+  box-shadow: 0 0 25px rgba(0, 198, 255, 0.45);
+
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+/* Seat Grid */
+
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 14px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.seat {
+  height: 48px;
+
+  border: none;
+  border-radius: 10px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.seat.available {
+  background: #ffffff;
+  color: #202020;
+}
+
+.seat.available:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.25);
+}
+
+.seat.selected {
+  background: #22c55e;
+  color: white;
+
+  box-shadow: 0 0 15px rgba(34, 197, 94, 0.6);
+}
+
+.seat.booked {
+  background: #ef4444;
+  color: white;
+  cursor: not-allowed;
+}
+
+/* Legend */
+
+.seat-legend {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.legend-circle {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.available-circle {
+  background: white;
+}
+
+.selected-circle {
+  background: #22c55e;
+}
+
+.booked-circle {
+  background: #ef4444;
+}
+
+/* Selection Info */
+
+.selection-info {
+  margin-top: 25px;
+  color: white;
+}
+
+.selection-info p {
+  margin: 7px 0;
+}
+
+/* Continue Button */
+
+.continue-btn {
+  margin-top: 20px;
+  padding: 13px 40px;
+
+  border: none;
+  border-radius: 30px;
+
+  background: linear-gradient(
+    90deg,
+    #2563eb,
+    #7c3aed
+  );
+
+  color: white;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.continue-btn:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 25px rgba(99, 102, 241, 0.5);
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+  .seat-page {
+    padding: 20px 10px;
+  }
+
+  .seat-card {
+    padding: 30px 15px;
+  }
+
+  .seat-card h1 {
+    font-size: 28px;
+  }
+
+  .stage {
+    width: 95%;
+  }
+
+  .seat-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+
+  .seat {
+    height: 42px;
+  }
+
+  .seat-legend {
+    gap: 15px;
+  }
+}
